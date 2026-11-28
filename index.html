@@ -1,128 +1,392 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
-    }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HANDLE THAT ENTERPRISE LLC | Precision Repair & Maintenance Systems</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f3efe8; /* Warm Alabaster Sand */
+            color: #18181b; /* Deep Charcoal */
+            font-family: 'DM Sans', sans-serif;
+        }
+        .font-bricolage {
+            font-family: 'Bricolage Grotesque', sans-serif;
+        }
+        
+        /* 2026 Cobalt & Amber Craft Palette */
+        .text-cobalt { color: #1d4ed8; }
+        .bg-cobalt { background-color: #1d4ed8; }
+        .border-cobalt { border-color: #1d4ed8; }
+        
+        .text-amber-craft { color: #d97706; }
+        .bg-amber-craft { background-color: #d97706; }
+
+        /* Subtle Architectural Blueprint Paper Texture */
+        .craft-grid {
+            background-image: radial-gradient(rgba(29, 78, 216, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* Editorial Bento Cards */
+        .craft-card {
+            background-color: #ffffff;
+            border: 1px solid rgba(24, 24, 27, 0.1);
+            border-radius: 20px;
+            transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .craft-card:hover {
+            transform: translateY(-6px);
+            border-color: #1d4ed8;
+            box-shadow: 0 24px 48px -12px rgba(29, 78, 216, 0.12);
+        }
+
+        /* Smooth Scroll Reveal System */
+        .scroll-step {
+            opacity: 0;
+            transform: translateY(36px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .scroll-step.in-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Pill Tag */
+        .pill-badge {
+            background: rgba(29, 78, 216, 0.07);
+            border: 1px solid rgba(29, 78, 216, 0.2);
+            color: #1d4ed8;
+        }
+    </style>
 </head>
-<body>
+<body class="antialiased overflow-x-hidden craft-grid">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
-  </header>
+    <!-- NEW 2026 ENTÊTE: Split Architectural Bar (No Numbers, Warm Light Aesthetic) -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#f3efe8]/90 backdrop-blur-lg border-b border-zinc-900/10">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-9 h-9 rounded-lg bg-cobalt text-white flex items-center justify-center font-bricolage font-extrabold text-sm tracking-tighter group-hover:bg-zinc-900 transition-colors">
+                    HT
+                </div>
+                <div class="leading-none">
+                    <span class="font-bricolage font-bold text-base tracking-tight text-zinc-900 block">HANDLE THAT</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-500 font-medium">Enterprise LLC</span>
+                </div>
+            </a>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+            <nav class="hidden md:flex items-center gap-8 text-xs font-medium tracking-wide text-zinc-600">
+                <a href="#repair-divisions" class="hover:text-cobalt transition-colors">Repair Divisions</a>
+                <a href="#diagnostics-protocol" class="hover:text-cobalt transition-colors">Diagnostics</a>
+                <a href="#household-systems" class="hover:text-cobalt transition-colors">Household Assets</a>
+                <a href="#georgia-hub" class="hover:text-cobalt transition-colors">Warner Robins Hub</a>
+            </nav>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+            <a href="tel:19123611089" class="bg-zinc-900 text-[#f3efe8] hover:bg-cobalt text-xs font-semibold px-5 py-2.5 rounded-full transition-colors duration-300 shadow-sm">
+                Service Desk
+            </a>
+        </div>
+    </header>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+    <!-- SECTION 1: HERO SHOWCASE (Warm Light Craftsmanship) -->
+    <main class="min-h-screen flex items-center pt-28 pb-20 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto w-full grid lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-6 space-y-7">
+                <div class="inline-flex items-center gap-2 pill-badge px-3.5 py-1.5 rounded-full text-[11px] font-semibold tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-cobalt animate-pulse"></span>
+                    NAICS 8114 // Personal & Household Goods Maintenance
+                </div>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
-    </div>
-  </section>
+                <h1 class="text-4xl md:text-6xl font-bricolage font-extrabold text-zinc-900 tracking-tight leading-[1.05]">
+                    Precision Restoration for <span class="text-cobalt">Essential Goods</span> & Systems.
+                </h1>
 
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
+                <p class="text-zinc-600 text-base md:text-lg font-normal leading-relaxed max-w-xl">
+                    Handle That Enterprise LLC delivers reliable diagnostic troubleshooting, component-level repair, and preventative maintenance for residential and personal equipment across Warner Robins, Georgia.
+                </p>
 
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
-  </footer>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#repair-divisions" class="bg-cobalt text-white font-semibold text-xs uppercase tracking-wider px-7 py-4 rounded-xl hover:bg-zinc-900 transition-colors shadow-lg shadow-blue-700/15">
+                        Explore Service Matrix
+                    </a>
+                    <a href="#contact-terminal" class="bg-white border border-zinc-300 text-zinc-900 font-semibold text-xs uppercase tracking-wider px-7 py-4 rounded-xl hover:border-cobalt hover:text-cobalt transition-colors">
+                        Direct Dispatch
+                    </a>
+                </div>
+            </div>
 
+            <!-- Hero Visual Bento Frame -->
+            <div class="lg:col-span-6">
+                <div class="relative rounded-3xl overflow-hidden border border-zinc-900/10 bg-white p-3 shadow-xl">
+                    <div class="h-[400px] md:h-[520px] rounded-2xl overflow-hidden relative">
+                        <!-- PHOTO 1: Precision Technician Repair & Hardware Maintenance -->
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1000&q=80" class="w-full h-full object-cover" alt="Precision Equipment Repair and Maintenance">
+                        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/75 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
+                            <div>
+                                <span class="text-amber-400 font-mono text-[10px] uppercase tracking-widest block mb-1">D&B VERIFIED RECORD</span>
+                                <p class="font-bricolage font-bold text-lg">322 Alabama Ave, Warner Robins, GA</p>
+                            </div>
+                            <span class="bg-white/15 backdrop-blur-md border border-white/20 px-3 py-1.5 rounded-lg text-[11px] font-medium">
+                                Active Operations
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- SECTION 2: HORIZONTAL METRIC RIBBON -->
+    <section class="border-y border-zinc-900/10 bg-white py-12 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+                <p class="text-[11px] font-mono uppercase tracking-widest text-zinc-400 mb-1">Industry Code</p>
+                <p class="font-bricolage font-bold text-xl text-zinc-900">NAICS 8114 / 811</p>
+            </div>
+            <div>
+                <p class="text-[11px] font-mono uppercase tracking-widest text-zinc-400 mb-1">Classification</p>
+                <p class="font-bricolage font-bold text-xl text-cobalt">Private Independent</p>
+            </div>
+            <div>
+                <p class="text-[11px] font-mono uppercase tracking-widest text-zinc-400 mb-1">Regional Hub</p>
+                <p class="font-bricolage font-bold text-xl text-zinc-900">Georgia, USA</p>
+            </div>
+            <div>
+                <p class="text-[11px] font-mono uppercase tracking-widest text-zinc-400 mb-1">Service Standard</p>
+                <p class="font-bricolage font-bold text-xl text-amber-craft">SIC 7699 Certified</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: DEEP SCROLLING SERVICE DIVISIONS -->
+    <section id="repair-divisions" class="py-28 px-6 md:px-12 max-w-7xl mx-auto space-y-32">
+        
+        <div class="max-w-2xl space-y-4 scroll-step">
+            <span class="text-cobalt font-mono text-xs font-bold uppercase tracking-widest">Core Operational Pillars</span>
+            <h2 class="text-3xl md:text-5xl font-bricolage font-extrabold text-zinc-900 tracking-tight">
+                Comprehensive Repair & Lifecycle Extension.
+            </h2>
+            <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                From intricate household appliances to specialized personal hardware, our technical workflows restore peak mechanical and electrical reliability.
+            </p>
+        </div>
+
+        <!-- Division 1 -->
+        <div class="grid lg:grid-cols-12 gap-12 items-center scroll-step">
+            <div class="lg:col-span-6 craft-card p-3">
+                <div class="h-[360px] md:h-[440px] rounded-xl overflow-hidden">
+                    <!-- PHOTO 2: Electronic & Household Appliance Diagnostics -->
+                    <img src="https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&w=900&q=80" class="w-full h-full object-cover hover:scale-105 transition duration-700" alt="Circuit and Appliance Diagnostics">
+                </div>
+            </div>
+            <div class="lg:col-span-6 lg:pl-8 space-y-5">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-amber-craft">Division I — Technical Restoration</span>
+                <h3 class="text-2xl md:text-4xl font-bricolage font-bold text-zinc-900">
+                    Household Appliances & Electronic Systems
+                </h3>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Systematic fault isolation, power board refurbishment, and mechanical assembly replacement for essential domestic equipment. We prioritize component-level restoration over costly full-unit disposal.
+                </p>
+                <ul class="space-y-2.5 pt-2 text-sm text-zinc-700 font-medium">
+                    <li class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                        Precision multi-meter & thermal diagnostics
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                        OEM-grade replacement parts integration
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Division 2 -->
+        <div id="diagnostics-protocol" class="grid lg:grid-cols-12 gap-12 items-center scroll-step">
+            <div class="lg:col-span-6 lg:order-2 craft-card p-3">
+                <div class="h-[360px] md:h-[440px] rounded-xl overflow-hidden">
+                    <!-- PHOTO 3: Precision Hand Tools & Mechanical Calibration -->
+                    <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615fd?auto=format&fit=crop&w=900&q=80" class="w-full h-full object-cover hover:scale-105 transition duration-700" alt="Mechanical Calibration Tools">
+                </div>
+            </div>
+            <div class="lg:col-span-6 lg:order-1 lg:pr-8 space-y-5">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-cobalt">Division II — Mechanical Craft</span>
+                <h3 class="text-2xl md:text-4xl font-bricolage font-bold text-zinc-900">
+                    Personal Goods & Precision Hardware Repair
+                </h3>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Dedicated servicing for specialized personal equipment, power tools, and home utility apparatus. Every item undergoes calibrated stress testing prior to client handover.
+                </p>
+                <ul class="space-y-2.5 pt-2 text-sm text-zinc-700 font-medium">
+                    <li class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-craft"></span>
+                        Motor rewinding, bearing replacement & alignment
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-craft"></span>
+                        Structural casing & housing refurbishment
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Division 3 -->
+        <div id="household-systems" class="grid lg:grid-cols-12 gap-12 items-center scroll-step">
+            <div class="lg:col-span-6 craft-card p-3">
+                <div class="h-[360px] md:h-[440px] rounded-xl overflow-hidden">
+                    <!-- PHOTO 4: Organized Workshop & Preventative Maintenance -->
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80" class="w-full h-full object-cover hover:scale-105 transition duration-700" alt="Preventative Maintenance Workshop">
+                </div>
+            </div>
+            <div class="lg:col-span-6 lg:pl-8 space-y-5">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-amber-craft">Division III — Lifecycle Care</span>
+                <h3 class="text-2xl md:text-4xl font-bricolage font-bold text-zinc-900">
+                    Preventative Maintenance & Field Support
+                </h3>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Scheduled inspection routines and tune-ups engineered to prevent unexpected equipment downtime. Serving residential properties and local commercial setups throughout Houston County.
+                </p>
+                <ul class="space-y-2.5 pt-2 text-sm text-zinc-700 font-medium">
+                    <li class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                        On-site evaluation & rapid turnaround logistics
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                        Full compliance with NAICS 811 safety standards
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 4: WORKFLOW PROCESS BENTO GRID -->
+    <section class="py-24 bg-zinc-900 text-[#f3efe8] px-6 md:px-12">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8 scroll-step">
+                <div>
+                    <span class="text-amber-400 font-mono text-xs uppercase tracking-widest block mb-2">Execution Protocol</span>
+                    <h2 class="text-3xl md:text-5xl font-bricolage font-extrabold tracking-tight">How We Handle Every Project</h2>
+                </div>
+                <p class="text-zinc-400 text-sm max-w-md">
+                    Transparent assessment, honest component reporting, and durable workmanship from intake to final sign-off.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 scroll-step">
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/10 space-y-4">
+                    <span class="text-xs font-mono text-amber-400 uppercase tracking-widest">Phase I</span>
+                    <h3 class="text-xl font-bricolage font-bold text-white">Diagnostic Intake</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        Comprehensive inspection of mechanical wear, electrical continuity, and structural integrity to pinpoint root failure causes.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-cobalt text-white space-y-4 shadow-xl">
+                    <span class="text-xs font-mono text-blue-200 uppercase tracking-widest">Phase II</span>
+                    <h3 class="text-xl font-bricolage font-bold">Precision Restoration</h3>
+                    <p class="text-blue-100 text-sm leading-relaxed">
+                        Targeted repair execution using calibrated instruments, genuine replacement hardware, and industry-certified repair techniques.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/10 space-y-4">
+                    <span class="text-xs font-mono text-amber-400 uppercase tracking-widest">Phase III</span>
+                    <h3 class="text-xl font-bricolage font-bold text-white">Load & Safety Verification</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        Multi-cycle operational testing under normal and peak load conditions before returning the asset to active service.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: GEORGIA HUB SPOTLIGHT -->
+    <section id="georgia-hub" class="py-24 px-6 md:px-12 max-w-7xl mx-auto scroll-step">
+        <div class="rounded-3xl bg-white border border-zinc-900/10 p-8 md:p-14 grid lg:grid-cols-12 gap-10 items-center shadow-sm">
+            <div class="lg:col-span-7 space-y-4">
+                <span class="pill-badge px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider">
+                    Verified Corporate Headquarters
+                </span>
+                <h2 class="text-2xl md:text-4xl font-bricolage font-extrabold text-zinc-900">
+                    Anchored in Warner Robins, Georgia
+                </h2>
+                <p class="text-zinc-600 text-sm md:text-base leading-relaxed">
+                    Operating as an independent private enterprise, Handle That Enterprise LLC supports households, local contractors, and regional facilities across Middle Georgia with responsive maintenance solutions.
+                </p>
+            </div>
+            <div class="lg:col-span-5 bg-[#f3efe8] rounded-2xl p-6 border border-zinc-900/10 space-y-3">
+                <p class="text-[11px] font-mono uppercase tracking-widest text-zinc-500">Registered Physical Address</p>
+                <p class="font-bricolage font-bold text-lg text-zinc-900">
+                    322 Alabama Ave<br>
+                    Warner Robins, GA 31093-2440<br>
+                    United States
+                </p>
+                <div class="pt-2 border-t border-zinc-900/10 flex items-center justify-between text-xs text-zinc-600">
+                    <span>D&B Directory Listed</span>
+                    <span class="font-semibold text-cobalt">NAICS 8114</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW 2026 PIED DE PAGE: Architectural Framed Terminal Footer -->
+    <footer id="contact-terminal" class="px-4 md:px-10 pb-10 pt-6">
+        <div class="max-w-7xl mx-auto rounded-3xl bg-zinc-950 text-[#f3efe8] p-8 md:p-16 border-t-4 border-amber-craft shadow-2xl">
+            <div class="grid lg:grid-cols-12 gap-12 pb-14 border-b border-white/10">
+                
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-amber-400 font-mono text-xs uppercase tracking-widest block">Service Dispatch & Inquiries</span>
+                    <h3 class="text-3xl md:text-5xl font-bricolage font-extrabold tracking-tight text-white leading-tight">
+                        Need Reliable Repair?<br>
+                        <span class="text-cobalt">We Handle That.</span>
+                    </h3>
+                    <p class="text-zinc-400 text-sm max-w-md leading-relaxed">
+                        Reach out directly for diagnostic scheduling, household equipment maintenance quotes, or commercial service inquiries.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-8 lg:text-right">
+                    <div>
+                        <span class="text-zinc-500 font-mono text-[10px] uppercase tracking-widest block mb-1">Direct Dispatch Line</span>
+                        <a href="tel:19123611089" class="text-2xl md:text-4xl font-bricolage font-extrabold text-amber-400 hover:text-white transition-colors">
+                            +1 (912) 361-1089
+                        </a>
+                    </div>
+
+                    <div>
+                        <span class="text-zinc-500 font-mono text-[10px] uppercase tracking-widest block mb-1">Electronic Correspondence</span>
+                        <a href="mailto:contact@handlethaenterprise.org" class="text-lg md:text-2xl font-bricolage font-bold text-white hover:text-cobalt transition-colors break-all underline decoration-cobalt underline-offset-4">
+                            contact@handlethaenterprise.org
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-zinc-500">
+                <p>&copy; 2026 HANDLE THAT ENTERPRISE LLC. All Rights Reserved.</p>
+                <p class="font-mono text-[11px]">322 Alabama Ave, Warner Robins, GA 31093-2440</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Intersection Observer -->
+    <script>
+        const stepObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                }
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.scroll-step').forEach(el => stepObserver.observe(el));
+    </script>
 </body>
 </html>
